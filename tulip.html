@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Girlfriend's Day ❤️</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:radial-gradient(circle,#fff8ef,#f5cfc0,#d99b82);
+font-family:cursive;
+}
+
+.card{
+width:370px;
+height:650px;
+position:relative;
+}
+
+
+/* Letter */
+
+.letter{
+position:absolute;
+top:25px;
+left:25px;
+right:25px;
+padding:22px;
+background:#ffffffcc;
+border-radius:25px;
+box-shadow:0 10px 30px #8d5b4b;
+text-align:center;
+opacity:0;
+transform:scale(0);
+transition:1s;
+z-index:5;
+}
+
+.letter.show{
+opacity:1;
+transform:scale(1);
+}
+
+.letter h1{
+color:#b45f70;
+font-size:25px;
+}
+
+.letter p{
+margin-top:15px;
+font-size:14px;
+line-height:1.5;
+color:#633f3f;
+}
+
+
+
+/* Bouquet */
+
+.bouquet{
+position:absolute;
+bottom:20px;
+width:100%;
+height:270px;
+cursor:pointer;
+}
+
+
+/* Tulips */
+
+.tulip{
+position:absolute;
+width:65px;
+height:60px;
+background:white;
+border-radius:50% 50% 35% 35%;
+box-shadow:0 0 20px white;
+animation:sway 3s infinite alternate;
+}
+
+
+.tulip:before,
+.tulip:after{
+content:"";
+position:absolute;
+background:white;
+width:45px;
+height:50px;
+border-radius:50%;
+top:5px;
+}
+
+.tulip:before{
+left:-18px;
+}
+
+.tulip:after{
+right:-18px;
+}
+
+
+.t1{left:150px;bottom:210px;}
+.t2{left:95px;bottom:160px;}
+.t3{right:95px;bottom:160px;}
+.t4{left:125px;bottom:120px;}
+.t5{right:125px;bottom:120px;}
+
+
+
+.stem{
+position:absolute;
+bottom:55px;
+width:7px;
+height:170px;
+background:#4c8b50;
+border-radius:10px;
+}
+
+.s1{left:180px;}
+.s2{left:130px;transform:rotate(-20deg);}
+.s3{left:230px;transform:rotate(20deg);}
+.s4{left:155px;}
+.s5{left:210px;}
+
+
+
+.wrap{
+position:absolute;
+bottom:0;
+left:95px;
+width:180px;
+height:100px;
+background:#e8c8b8;
+clip-path:polygon(20% 0,80% 0,100% 100%,0 100%);
+}
+
+.ribbon{
+position:absolute;
+bottom:20px;
+left:173px;
+width:25px;
+height:70px;
+background:#d98599;
+}
+
+
+
+.leaf{
+position:absolute;
+width:60px;
+height:25px;
+background:#5c9955;
+border-radius:100% 0;
+}
+
+.l1{
+left:110px;
+bottom:100px;
+transform:rotate(-35deg);
+}
+
+.l2{
+right:110px;
+bottom:100px;
+transform:scaleX(-1) rotate(-35deg);
+}
+
+
+
+@keyframes sway{
+from{transform:rotate(-5deg);}
+to{transform:rotate(5deg);}
+}
+
+
+
+/* Hearts */
+
+.heart{
+position:absolute;
+color:#d96b86;
+font-size:25px;
+animation:float 7s infinite;
+}
+
+.h1{left:10%;}
+.h2{right:15%;animation-delay:2s;}
+.h3{left:50%;animation-delay:4s;}
+
+
+@keyframes float{
+
+0%{
+bottom:-10%;
+opacity:0;
+}
+
+30%{
+opacity:1;
+}
+
+100%{
+bottom:110%;
+opacity:0;
+transform:rotate(360deg);
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+
+<div class="letter">
+
+<h1>
+Happy Girlfriend's Day Babyyyy ❤️
+</h1>
+
+<p>
+
+Happy Girlfriend's Day babyyyy. 🌷🌷
+<br><br>
+
+Every day with you adds something special to my life.
+Your smile makes difficult days feel lighter, and your
+care reminds me how lucky I am to have you.
+<br><br>
+
+Thank you for being yourself and for being by my side.
+I hope today reminds you how deeply you're appreciated.
+<br><br>
+
+I don't know what the future holds, but I hope we keep
+making beautiful memories together.
+<br><br>
+
+Happy Girlfriend's Day, Babyyy 😚💋
+<br><br>
+
+Forever yours,<br>
+Rahul ❤️
+
+</p>
+
+</div>
+
+
+
+<div class="bouquet">
+
+<div class="stem s1"></div>
+<div class="stem s2"></div>
+<div class="stem s3"></div>
+<div class="stem s4"></div>
+<div class="stem s5"></div>
+
+
+<div class="tulip t1"></div>
+<div class="tulip t2"></div>
+<div class="tulip t3"></div>
+<div class="tulip t4"></div>
+<div class="tulip t5"></div>
+
+
+<div class="leaf l1"></div>
+<div class="leaf l2"></div>
+
+
+<div class="wrap"></div>
+<div class="ribbon"></div>
+
+
+</div>
+
+
+<div class="heart h1">❤</div>
+<div class="heart h2">❤</div>
+<div class="heart h3">❤</div>
+
+
+</div>
+
+
+
+<script>
+
+let bouquet=document.querySelector(".bouquet");
+let letter=document.querySelector(".letter");
+
+bouquet.onclick=function(){
+letter.classList.add("show");
+}
+
+</script>
+
+
+</body>
+</html>
